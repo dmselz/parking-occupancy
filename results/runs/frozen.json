@@ -1,0 +1,92 @@
+{
+  "v3-17": {
+    "model": "v3",
+    "seed": 17,
+    "epoch": 2,
+    "epochs": 5,
+    "threshold": 0.36,
+    "score_050": 0.9990660567697023,
+    "score_tuned": 0.9992993052676437,
+    "weights": "075364c3d522caa1d4d4f5f037f8d19ac533f7335b7d6f30ab90e2d428cbaa53"
+  },
+  "v4-17": {
+    "model": "v4",
+    "seed": 17,
+    "epoch": 4,
+    "epochs": 7,
+    "threshold": 0.38,
+    "score_050": 0.9967348629988062,
+    "score_tuned": 0.9972000591016549,
+    "weights": "6c933bb40f8506a64474a060dcb6776e39b22ff1fab903a6cca94826a175fa55"
+  },
+  "tiny-17": {
+    "model": "tiny",
+    "seed": 17,
+    "epoch": 2,
+    "epochs": 5,
+    "threshold": 0.48,
+    "score_050": 0.9992994635638647,
+    "score_tuned": 0.9995329229737813,
+    "weights": "080819f2143c73b58d21626cc7de6385507ef0a270e87148a39a1776a630d12a"
+  },
+  "v3-42": {
+    "model": "v3",
+    "seed": 42,
+    "epoch": 4,
+    "epochs": 7,
+    "threshold": 0.76,
+    "score_050": 0.9981308457306592,
+    "score_tuned": 0.9988324392731077,
+    "weights": "9a4c7cad28dc832477d5a423260ae4164f372200db208bdfb70747598e69c308"
+  },
+  "v4-42": {
+    "model": "v4",
+    "seed": 42,
+    "epoch": 8,
+    "epochs": 10,
+    "threshold": 0.34,
+    "score_050": 0.9978998088986182,
+    "score_tuned": 0.9988327025016048,
+    "weights": "3746e96ca56a6f37ae89ad13f126c1a42aa093fc43aaa04e0ac7d9e5e965687f"
+  },
+  "tiny-42": {
+    "model": "tiny",
+    "seed": 42,
+    "epoch": 2,
+    "epochs": 5,
+    "threshold": 0.5,
+    "score_050": 0.9990660567697023,
+    "score_tuned": 0.9990660567697023,
+    "weights": "1a1846f5572695ff776681cb8d50d7ff4b539d561558c8a7851e24156ebc68bc"
+  },
+  "v3-2026": {
+    "model": "v3",
+    "seed": 2026,
+    "epoch": 7,
+    "epochs": 10,
+    "threshold": 0.5,
+    "score_050": 0.9995329229737813,
+    "score_tuned": 0.9995329229737813,
+    "weights": "89ee16f03a67323b3eeee01cd8e7ab23e7f39e95f42fa59caa55a83810fd8c6e"
+  },
+  "v4-2026": {
+    "model": "v4",
+    "seed": 2026,
+    "epoch": 2,
+    "epochs": 5,
+    "threshold": 0.23,
+    "score_050": 0.9969677485563803,
+    "score_tuned": 0.9990658459475625,
+    "weights": "15b48007293c799c268f1ace48dcb5ebc6e56f94e5358dc4237dead96cf78b80"
+  },
+  "tiny-2026": {
+    "model": "tiny",
+    "seed": 2026,
+    "epoch": 1,
+    "epochs": 4,
+    "threshold": 0.74,
+    "score_050": 0.9983650456245019,
+    "score_tuned": 0.9985990851545534,
+    "weights": "d6139c75be8831b15a047ae639c4c1b0c4607b9685529eef9921ae1a5c6132d0"
+  }
+}

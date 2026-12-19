@@ -1,0 +1,13 @@
+tmp/
+data/private/
+.venv/
+weights/
+__pycache__/
+data/
+hf_dataset/
+results/data/*context.jpg
+results/data/examples.jpg
+results/data/pairs-*.jpg
+results/**/*.pt
+figures/gradcam.png
+figures/*-local.jpg
